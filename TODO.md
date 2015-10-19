@@ -1,5 +1,3 @@
-#### Enhacement
-
 - Refact files to the structure as application app
 
 - Synchronize tweets collected and trained for not classify tweets already trained
