@@ -1,5 +1,17 @@
-- Refact files to the structure of applications in Python
+#### Enhacement
 
-- Create options to synchronize tweets collected and trained
+- Refact files to the structure as application app
 
-- Update readme with cli help
+- Synchronize tweets collected and trained for not classify tweets already trained
+
+  - In old version I use two files, one with some tweets already classified and other with many tweets to be classified.
+
+- Trigger a thread to collect tweets in real time
+
+  - [In old version I collect directly twitter stream](https://github.com/fernandopso/mining-svm-tfidf/blob/9fe91ea205c67db34eb61bc059dd375cd49f8eac/collect/Collect.py) and now i use [Tweetpy](https://github.com/tweepy/tweepy).
+
+  - Disadvantage: Tweetpy collect only 15 tweets per request
+
+- Shared database
+
+- Display cli help in readme
