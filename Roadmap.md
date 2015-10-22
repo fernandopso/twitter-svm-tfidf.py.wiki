@@ -11,6 +11,4 @@
 
   - Tweetpy collect only 15 tweets per request (remember: read code/documentation of [Tweetpy](https://github.com/tweepy/tweepy) to change this)
 
-- Shared database
-
-- Display cli help in readme
+- Shared database?
