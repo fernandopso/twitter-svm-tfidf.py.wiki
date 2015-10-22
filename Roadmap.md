@@ -3,7 +3,7 @@
 - Synchronize tweets collected and trained for not classify tweets already trained
 
   - In old version I use two files, one with some tweets already classified and other with many tweets to be classified.
-  - The current loading pick all files collected for it to be done training
+  - The current loading pick all files collected to be train and predic (BUG)
 
 - Trigger a thread to collect tweets in real time
 
