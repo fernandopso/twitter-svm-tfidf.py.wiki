@@ -1,7 +1,15 @@
+BUG
+=
+
 - Synchronize tweets collected and trained for not classify tweets already trained
 
   - In old version I use two files, one with some tweets already classified and other with many tweets to be classified.
+
   - The current loading pick all files collected to be train and predict (BUG)
+  
+
+Enhancement
+=
 
 - Trigger a thread to collect tweets in real time
 
@@ -9,4 +17,3 @@
 
   - Tweetpy collect only 15 tweets per request (remember: read code/documentation of [Tweetpy](https://github.com/tweepy/tweepy) to change this)
 
-- Shared database?
