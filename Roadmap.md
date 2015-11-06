@@ -1,5 +1,3 @@
-- Refact files to the structure as application app
-
 - Synchronize tweets collected and trained for not classify tweets already trained
 
   - In old version I use two files, one with some tweets already classified and other with many tweets to be classified.
