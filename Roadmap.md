@@ -1,4 +1,6 @@
 - Configure build to container-based infrastructure
+ 
+  - Read: http://docs.travis-ci.com/user/migrating-from-legacy/?utm_source=legacy-notice&utm_medium=banner&utm_campaign=legacy-upgrade
 
 - Synchronize tweets collected and trained for not classify tweets already trained
 
