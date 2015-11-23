@@ -1,4 +1,4 @@
-- Configure build to container-based infrastructure
+- Configure build as container-based infrastructure
  
   - Travis-CI Documentation: [Migrating from legacy to container-based infrastructure](http://docs.travis-ci.com/user/migrating-from-legacy/?utm_source=legacy-notice&utm_medium=banner&utm_campaign=legacy-upgrade)
 
