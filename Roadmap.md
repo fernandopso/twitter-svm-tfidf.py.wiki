@@ -1,4 +1,4 @@
-- Configure Build Travis to container-based infrastructure
+- Configure build to container-based infrastructure
 
 - Synchronize tweets collected and trained for not classify tweets already trained
 
