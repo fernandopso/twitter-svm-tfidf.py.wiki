@@ -5,9 +5,10 @@
   - The current loading pick all files collected to be train and predict (WRONG LOGIC)
   
 
+
 - Trigger a thread to collect tweets in real time
 
   - In old version I collect directly from [twitter stream](https://github.com/fernandopso/mining-svm-tfidf/blob/9fe91ea205c67db34eb61bc059dd375cd49f8eac/collect/Collect.py) and now i use [Tweetpy](https://github.com/tweepy/tweepy).
 
-  - Tweetpy collect only 15 tweets per request (remember: read code/documentation of [Tweetpy](https://github.com/tweepy/tweepy) to change this)
+  - [Tweetpy](https://github.com/tweepy/tweepy collect only 15 tweets per request
 
