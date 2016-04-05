@@ -2,7 +2,7 @@
 
   - In old version I use two files, one with some tweets already classified and other with many tweets to be classified.
 
-  - The current loading pick all files collected to be train and predict (BUG)
+  - The current loading pick all files collected to be train and predict (WRONG LOGIC)
   
 
 - Trigger a thread to collect tweets in real time
