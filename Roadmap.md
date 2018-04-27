@@ -1,6 +1,6 @@
 - Synchronize tweets collected and trained for not classify tweets already trained
 
-  - The **old version** used two files (file1.json with some tweets already classified and file2.json with many tweets to be classified). The **current version** load all files from "collected folder" to be _classified_ and _predicate_ (WRONG LOGIC).
+  - The **old version** used two files (file1.json with some tweets already classified and file2.json with many tweets to be classified). The **current version** load all files from "collected folder" to be _classified_ and _predicate_.
 
 - Collect more tweets
 
